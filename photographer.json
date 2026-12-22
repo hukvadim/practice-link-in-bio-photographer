@@ -1,0 +1,29 @@
+{
+  "fictional": true,
+  "name": "Максим",
+  "city": "Рівне",
+  "packages": [
+    {
+      "name": "Міні",
+      "duration": "1 година",
+      "photos": 20,
+      "price_uah": 2500
+    },
+    {
+      "name": "Сімейна",
+      "duration": "2 години",
+      "photos": 40,
+      "price_uah": 4000
+    },
+    {
+      "name": "Весілля",
+      "duration": "день",
+      "photos": 300,
+      "price_uah": 18000
+    }
+  ],
+  "delivery_time": null,
+  "payment": null,
+  "booking_contact": null,
+  "gallery_notice": "Навчальні ілюстрації"
+}
